@@ -1,3 +1,5 @@
+> **This project is no longer maintained.** This repository is archived and read-only. Foundation for Sites continues as [Yeti](https://github.com/foundation/yeti). To build static pages, see [Proton](https://github.com/foundation/proton).
+
 # ZURB Template
 
 **Please open all issues with this template on the main [Foundation for Sites](https://github.com/foundation/foundation-sites/issues) repo.**
